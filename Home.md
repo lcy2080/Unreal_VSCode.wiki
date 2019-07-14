@@ -20,4 +20,21 @@ Welcome to the Unreal_VSCode wiki!
 > link : [Unreal Document - Downloading Unreal Engine Source Code](https://docs.unrealengine.com/en-US/GettingStarted/DownloadingUnrealEngine/index.html)<br>
 > refer to this link to install unreal engine from source code.
 
-### How to add some build / launch options
+### Make Project and Change code editor to VSCode
+
+> on **{Your UE4 Source Code Folder}\Engine\Binaries\Win64** Folder, you can find **UE4Editor.exe**<br>
+> <br>
+> execute **UE4Editor.exe**. if it is the first execution **it takes long time on 45%. It's not an error. Don't worry. Just wait until Editor Loaded.**<br>
+> <br>
+> <p align="center"><img width="1000" height="692" src="https://github.com/lcy2080/Unreal_VSCode/blob/master/Images/Unreal_MakeProject.png"></p>
+> Create Project. I made named "VSCodeProject." click the Create Project Button.<br>
+> <br>
+> <p align="center"><img width="1000" height="494" src="https://github.com/lcy2080/Unreal_VSCode/blob/master/Images/VSCodeProjectFolder_00.png"></p>
+> Close the Visual Studio and Run uproject files.<br>
+> <br>
+> <p align="center"><img width="491" height="252" src="https://github.com/lcy2080/Unreal_VSCode/blob/master/Images/VSCodeProjectFolder_01.png"></p>
+> Click 'Yes' on this window.<br>
+> <br>
+> <p align="center"><img width="491" height="252" src="https://github.com/lcy2080/Unreal_VSCode/blob/master/Images/VSCodeProjectFolder_02.png"></p>
+> It takes quite long time too.<br>
+> If have some problem to build project via uproject file, build on visual studio.
