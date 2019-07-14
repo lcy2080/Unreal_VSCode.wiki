@@ -37,4 +37,3 @@ Welcome to the Unreal_VSCode wiki!
 > <br>
 > <p align="center"><img width="491" height="252" src="https://github.com/lcy2080/Unreal_VSCode/blob/master/Images/VSCodeProjectFolder_02.png"></p>
 > It takes quite long time too.<br>
-> If have some problem to build project via uproject file, build on visual studio.
